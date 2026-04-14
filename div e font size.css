@@ -1,0 +1,140 @@
+.card{
+    background-color: aquamarine;
+    width: 300px;
+    height: 150px;
+    text-align: center;
+    margin-bottom: 50px;
+    display: inline-block;
+}
+
+.card1{
+    background-color: rgb(0, 110, 74);
+    width: 500px;
+    height: 300px;
+    text-align: center;
+    margin-bottom: 100px;
+    display: inline-block;
+}
+
+.card2{
+    width: 500px;
+    height: 500px;
+    text-align: center;
+    margin-bottom: 100px;
+    display: inline-block;
+}
+
+.img_card{
+
+    width: 100px;
+    filter: hue-rotate(180);
+
+}
+
+.border{
+    
+    border: 3px solid blue;
+    border-radius: 10px;
+
+}
+
+.arial{
+
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.tf2_font{
+
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+
+}
+
+.red{
+
+    color: red;
+
+}
+
+.yellow{
+
+    color: yellow;
+
+}
+
+.bkg_blueviolet{
+
+    background-color: blueviolet;
+
+}
+
+.bkg_brown{
+
+    background-color: brown;
+
+}
+
+.bkg_lime{
+
+    background-color: rgb(0, 255, 0);
+
+}
+
+.bkg_lightblue{
+
+    background-color: aquamarine;
+
+}
+
+.fat{
+
+    font-size: 50px;
+    font-weight: 800;
+
+}
+
+.thin{
+
+    font-size: 20px;
+    font-weight: 300;
+
+}
+
+.medium{
+
+    font-size: 24px;
+    font-weight: 600;
+
+}
+
+.thinner{
+
+    font-size: 10px;
+    font-weight: 100;
+
+}
+
+.big{
+
+    font-size: 50px;
+
+}
+
+.detach{
+
+    margin-top: 30px;
+    margin-bottom: -30px;
+
+}
+
+.smokingshadow{
+
+    text-shadow: black 5px 0 6px;
+
+}
+
+.outline{
+
+    -webkit-text-strike: 2px black;
+
+}
+
